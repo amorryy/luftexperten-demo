@@ -1,0 +1,7 @@
+{
+  "name": "luftexperten-demo",
+  "private": true,
+  "dependencies": {
+    "resend": "^4.0.0"
+  }
+}
